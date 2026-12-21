@@ -12,4 +12,3 @@
 
 <p align="right"><a href="https://www.linkedin.com/in/Juan-D-Vidal"><img align="left" width="48%" src="./assets/linkedin.svg" alt="LinkedIn: in/Juan-D-Vidal" /></a><a href="mailto:gutirrezvidalj@gmail.com"><img width="48%" src="./assets/mail.svg" alt="Email: gutirrezvidalj@gmail.com" /></a></p>
 
-<p align="center"><img src="./assets/buttons.svg" width="288" alt="88x31 buttons: arch btw, kotlin dev, tty only" /></p>
