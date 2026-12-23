@@ -2,7 +2,7 @@
 
 <p><img align="right" width="28%" src="https://media.tenor.com/Idqq7bDMFXkAAAAi/holomyth-gawr.gif" alt="Chibi typing at a keyboard" /><img width="68%" src="./assets/about.svg" alt="neofetch: Arch Linux x86_64, Colombia, coding since 2021, zsh, Neovim and Android Studio, focus on Android, web and AI agents, fueled by coffee" /></p>
 
-<p align="right"><img align="left" width="27%" src="https://media.tenor.com/0kdyGbikjlAAAAAM/hayasaka-ai-hayasaka.gif" alt="Hayasaka typing" /><img width="68%" src="./assets/skills.svg" alt="Skills: Kotlin, Python, TypeScript, Java, SQL; Jetpack Compose, Room, Hilt, Media3, Coroutines, React Native; Next.js, React, Tailwind CSS, Vite; FastAPI, Spring Boot, Supabase, PostgreSQL, SQLite, REST, LLMs (OpenRouter); Git, Docker, Vercel, Railway, Firebase, Gradle" /></p>
+<p align="right"><img align="left" width="27%" src="https://media.tenor.com/0kdyGbikjlAAAAAM/hayasaka-ai-hayasaka.gif" alt="Hayasaka typing" /><img width="68%" src="./assets/skills.svg" alt="Skills. Languages: Kotlin, Java, Python, TypeScript, JavaScript. Mobile: Jetpack Compose, React Native, Ionic. Web: React, Next.js, Angular, Tailwind CSS, Vite. Backend: Spring Boot, FastAPI, Apache Kafka, Firebase, REST. Databases: PostgreSQL, MySQL, MariaDB, SQLite, Supabase. Tooling: Git, GitHub, Docker, Linux, Neovim, Bash, Android Studio, Gradle, Vercel, Railway" /></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanD-coder/JuanD-coder/output/pacman-contribution-graph-dark.svg">
